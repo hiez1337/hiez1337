@@ -116,9 +116,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,python,ts,js,powershell,qt,react,electron,tailwind,git,github,visualstudio,vscode,linux&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs,dotnet,python,ts,js,powershell,qt,react,electron,tailwind,git,github,visualstudio,vscode,linux&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,python,ts,js,powershell,qt,react,electron,tailwind,git,github,visualstudio,vscode,linux&perline=8&theme=dark" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpython%2Cts%2Cjs%2Cpowershell%2Cqt%2Creact%2Celectron%2Ctailwind%2Cflutter%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Clinux&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpython%2Cts%2Cjs%2Cpowershell%2Cqt%2Creact%2Celectron%2Ctailwind%2Cflutter%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Clinux&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpython%2Cts%2Cjs%2Cpowershell%2Cqt%2Creact%2Celectron%2Ctailwind%2Cflutter%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Clinux&perline=8&theme=dark" alt="Tech Stack" />
   </picture>
 </div>
 
