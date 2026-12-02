@@ -6,9 +6,9 @@
 
   <!-- Adaptive Typing Banner (Dark / Light) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9+(hiez1337);%D0%94%D0%B5%D1%81%D0%BA%D1%82%D0%BE%D0%BF+%D0%B8+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5+%D1%83%D1%82%D0%B8%D0%BB%D0%B8%D1%82%D1%8B+Windows;C%23+(.NET+%2F+WinUI+3)+%E2%80%A2+Python+%E2%80%A2+TypeScript;%D0%90%D0%B2%D1%82%D0%BE%D1%80+SCEWIN-Studio+%D0%B8+TeleClean" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2F6FEB&center=true&vCenter=true&width=640&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9+(hiez1337);%D0%94%D0%B5%D1%81%D0%BA%D1%82%D0%BE%D0%BF+%D0%B8+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5+%D1%83%D1%82%D0%B8%D0%BB%D0%B8%D1%82%D1%8B+Windows;C%23+(.NET+%2F+WinUI+3)+%E2%80%A2+Python+%E2%80%A2+TypeScript;%D0%90%D0%B2%D1%82%D0%BE%D1%80+SCEWIN-Studio+%D0%B8+TeleClean" />
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9+(hiez1337);%D0%94%D0%B5%D1%81%D0%BA%D1%82%D0%BE%D0%BF+%D0%B8+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5+%D1%83%D1%82%D0%B8%D0%BB%D0%B8%D1%82%D1%8B+Windows;C%23+(.NET+%2F+WinUI+3)+%E2%80%A2+Python+%E2%80%A2+TypeScript;%D0%90%D0%B2%D1%82%D0%BE%D1%80+SCEWIN-Studio+%D0%B8+TeleClean" alt="Привет, я Андрей (hiez1337)" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9+(hiez1337);%D0%94%D0%B5%D1%81%D0%BA%D1%82%D0%BE%D0%BF+%D0%B8+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5+%D1%83%D1%82%D0%B8%D0%BB%D0%B8%D1%82%D1%8B+Windows;C%23+(.NET+%2F+WinUI+3)+%E2%80%A2+Rust+%E2%80%A2+Python+%E2%80%A2+TypeScript;%D0%90%D0%B2%D1%82%D0%BE%D1%80+DNSPlane%2C+SCEWIN-Studio+%D0%B8+TeleClean" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2F6FEB&center=true&vCenter=true&width=640&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9+(hiez1337);%D0%94%D0%B5%D1%81%D0%BA%D1%82%D0%BE%D0%BF+%D0%B8+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5+%D1%83%D1%82%D0%B8%D0%BB%D0%B8%D1%82%D1%8B+Windows;C%23+(.NET+%2F+WinUI+3)+%E2%80%A2+Rust+%E2%80%A2+Python+%E2%80%A2+TypeScript;%D0%90%D0%B2%D1%82%D0%BE%D1%80+DNSPlane%2C+SCEWIN-Studio+%D0%B8+TeleClean" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C+%D1%8F+%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9+(hiez1337);%D0%94%D0%B5%D1%81%D0%BA%D1%82%D0%BE%D0%BF+%D0%B8+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B5+%D1%83%D1%82%D0%B8%D0%BB%D0%B8%D1%82%D1%8B+Windows;C%23+(.NET+%2F+WinUI+3)+%E2%80%A2+Rust+%E2%80%A2+Python+%E2%80%A2+TypeScript;%D0%90%D0%B2%D1%82%D0%BE%D1%80+DNSPlane%2C+SCEWIN-Studio+%D0%B8+TeleClean" alt="Привет, я Андрей (hiez1337)" />
   </picture>
 
   <p align="center">
@@ -26,9 +26,9 @@
 
 ### Обо мне
 
-Пишу нативные десктопные утилиты для Windows, низкоуровневые системные и сетевые инструменты, софт для аналитики CS2 и мобильные приложения. Работаю с C# / .NET 8 (WinUI 3, Fluent Design), Python (Flet, PyQt6, Rich TUI), TypeScript (React Native / Expo, Electron, React) и PowerShell.
+Пишу нативные десктопные утилиты для Windows, низкоуровневые системные и сетевые инструменты, софт для аналитики CS2 и мобильные приложения. Основной стек: C# / .NET 8 (WinUI 3, WPF), Rust (Tauri v2), Python (Flet, PyQt6), TypeScript (React Native / Expo, Electron, React) и PowerShell.
 
-Разбираюсь в том, как устроены Windows и UEFI, парсю `.dem`-файлы CS2, делаю утилиты для оптимизации, работаю с Telegram и занимаюсь агентной ИИ-автоматизацией. Открыт к open-source проектам, идеям десктопных утилит и совместной работе.
+Разбираюсь в том, как устроены Windows и UEFI, парсю `.dem`-файлы CS2, делаю утилиты для оптимизации, работаю с Telegram, локальной нарезкой видео и агентной ИИ-автоматизацией. Открыт к open-source проектам, идеям десктопных утилит и совместной работе.
 
 ---
 
@@ -37,9 +37,20 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/hiez1337/dnsplane">DNSPlane</a></h3>
+      <p align="center">
+        Переключает шифрованный DNS (IPv4+IPv6 DoH) в Windows 10/11, включает опциональный локальный Split-DNS прокси и проверяет сеть на Rust, Tauri v2 и React 19.
+      </p>
+      <p align="center">
+        <a href="https://github.com/hiez1337/dnsplane/releases/latest"><img src="https://img.shields.io/github/v/release/hiez1337/dnsplane?style=flat-square&color=7AA2F7" alt="Release" /></a>
+        <img src="https://img.shields.io/badge/Rust-DEA584?style=flat-square&logo=rust&logoColor=black" alt="Rust" />
+        <img src="https://img.shields.io/badge/Tauri%20v2-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri v2" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/hiez1337/SCEWIN-Studio">SCEWIN-Studio</a></h3>
       <p align="center">
-        GUI на .NET 8 (Fluent Design): открывает и редактирует параметры UEFI NVRAM на платах AMI Aptio V (AMISCE / SCEWIN).
+        WPF GUI на .NET 8 (Fluent Design): открывает и редактирует параметры UEFI NVRAM на платах AMI Aptio V (AMISCE / SCEWIN).
       </p>
       <p align="center">
         <a href="https://github.com/hiez1337/SCEWIN-Studio/releases/latest"><img src="https://img.shields.io/github/v/release/hiez1337/SCEWIN-Studio?style=flat-square&color=7AA2F7" alt="Release" /></a>
@@ -47,6 +58,8 @@
         <img src="https://img.shields.io/badge/UEFI%20%2F%20NVRAM-1E2028?style=flat-square" alt="UEFI" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/hiez1337/TeleClean">TeleClean</a></h3>
       <p align="center">
@@ -58,28 +71,15 @@
         <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/hiez1337/SteamCleaner">SteamCleaner</a></h3>
       <p align="center">
-        Утилита с Flet GUI: находит и чистит кэш CS2 и Steam, включая GPU-шейдеры, Steam CEF и разросшиеся кэши.
+        Утилита с Flet GUI: находит и чистит кэш CS2 и Steam, включая GPU-шейдеры, Steam CEF, записи игр и разросшиеся кэши.
       </p>
       <p align="center">
         <a href="https://github.com/hiez1337/SteamCleaner/releases/latest"><img src="https://img.shields.io/github/v/release/hiez1337/SteamCleaner?style=flat-square&color=7AA2F7" alt="Release" /></a>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/Flet%20GUI-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flet" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/hiez1337/win-doh-dns-switcher">win-doh-dns-switcher</a></h3>
-      <p align="center">
-        Переключает IPv4 DoH и DNS в Windows 11, замеряет доступность в реальном времени, работает с VPN/TUN и показывает всё в Rich TUI.
-      </p>
-      <p align="center">
-        <a href="https://github.com/hiez1337/win-doh-dns-switcher/releases/latest"><img src="https://img.shields.io/github/v/release/hiez1337/win-doh-dns-switcher?style=flat-square&color=7AA2F7" alt="Release" /></a>
-        <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-        <img src="https://img.shields.io/badge/Rich%20TUI-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       </p>
     </td>
   </tr>
@@ -110,7 +110,7 @@
 </table>
 
 <p align="center">
-  <sub>Ещё один проект — <a href="https://github.com/hiez1337/cs2-demo-hub"><b>cs2-demo-hub</b></a>: скачивает и загружает демки FACEIT через Electron, React и Cloudflare R2.</sub>
+  <sub>Ещё проекты: <a href="https://github.com/hiez1337/cs2-demo-hub"><b>cs2-demo-hub</b></a> (скачивает демки FACEIT и загружает их на csrep.gg через Electron, React и Cloudflare R2) и <a href="https://github.com/hiez1337/viralcut"><b>viralcut</b></a> (форк ViralCut с CUDA, Whisper large-v3 и NVENC — локально режет видео и стримы на клипы).</sub>
 </p>
 
 ---
@@ -119,9 +119,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpython%2Cts%2Cjs%2Cpowershell%2Cqt%2Creact%2Celectron%2Ctailwind%2Cflutter%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Clinux&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpython%2Cts%2Cjs%2Cpowershell%2Cqt%2Creact%2Celectron%2Ctailwind%2Cflutter%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Clinux&perline=8&theme=light" />
-    <img src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpython%2Cts%2Cjs%2Cpowershell%2Cqt%2Creact%2Celectron%2Ctailwind%2Cflutter%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Clinux&perline=8&theme=dark" alt="Стек и инструменты" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Crust%2Ctauri%2Cpython%2Cts%2Cjs%2Cpowershell%2Cqt%2Creact%2Celectron%2Ctailwind%2Cflutter%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Clinux&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Crust%2Ctauri%2Cpython%2Cts%2Cjs%2Cpowershell%2Cqt%2Creact%2Celectron%2Ctailwind%2Cflutter%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Clinux&perline=9&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Crust%2Ctauri%2Cpython%2Cts%2Cjs%2Cpowershell%2Cqt%2Creact%2Celectron%2Ctailwind%2Cflutter%2Cgit%2Cgithub%2Cvisualstudio%2Cvscode%2Clinux&perline=9&theme=dark" alt="Стек и инструменты" />
   </picture>
 </div>
 
